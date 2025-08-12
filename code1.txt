@@ -1,3 +1,7 @@
 this is the class that we are in 
 
-a = int(input("enter any number"))
+a = int(input("enter a number"))
+if(a % 2 == 0):
+	print("It is Odd",a)
+else:
+	print("It is even",a)
