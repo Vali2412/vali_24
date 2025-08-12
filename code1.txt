@@ -5,3 +5,4 @@ if(a % 2 == 0):
 	print("It is Odd",a)
 else:
 	print("It is even",a)
+output : It is Odd
