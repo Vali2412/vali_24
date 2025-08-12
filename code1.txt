@@ -6,3 +6,4 @@ if(a % 2 == 0):
 else:
 	print("It is even",a)
 output : It is Odd
+Now go and sleep you have successfully runned the program
